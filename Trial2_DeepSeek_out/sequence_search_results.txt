@@ -1,0 +1,36 @@
+Searching for sequence: TGGGCGAAGCGCT
+Started at: Mon Nov  3 11:01:57 PM EST 2025
+----------------------------------------
+Processing: fastq/ERR10802863_R1.fastq.gz
+  ✓ FOUND 3 occurrence(s) of 'TGGGCGAAGCGCT'
+  ---
+Processing: fastq/ERR10802863_R2.fastq.gz
+  ✗ Sequence not found
+  ---
+Processing: fastq/ERR10802864_R1.fastq.gz
+  ✗ Sequence not found
+  ---
+Processing: fastq/ERR10802864_R2.fastq.gz
+  ✗ Sequence not found
+  ---
+Processing: fastq/ERR10802865_R1.fastq.gz
+  ✓ FOUND 1 occurrence(s) of 'TGGGCGAAGCGCT'
+  ---
+Processing: fastq/ERR10802865_R2.fastq.gz
+  ✗ Sequence not found
+  ---
+Processing: fastq/ERR10802866_R1.fastq.gz
+  ✓ FOUND 2 occurrence(s) of 'TGGGCGAAGCGCT'
+  ---
+Processing: fastq/ERR10802866_R2.fastq.gz
+  ✗ Sequence not found
+  ---
+Processing: fastq/ERR10802867_R1.fastq.gz
+  ✓ FOUND 3 occurrence(s) of 'TGGGCGAAGCGCT'
+  ---
+Processing: fastq/ERR10802867_R2.fastq.gz
+  ✗ Sequence not found
+  ---
+----------------------------------------
+Search completed at: Mon Nov  3 11:02:04 PM EST 2025
+Total matches across all files: 9

@@ -1,0 +1,5 @@
+Files containing 'TGGGCGAAGCGCT':
+  ✓ FOUND 3 occurrence(s) of 'TGGGCGAAGCGCT'
+  ✓ FOUND 1 occurrence(s) of 'TGGGCGAAGCGCT'
+  ✓ FOUND 2 occurrence(s) of 'TGGGCGAAGCGCT'
+  ✓ FOUND 3 occurrence(s) of 'TGGGCGAAGCGCT'
