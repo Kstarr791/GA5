@@ -1,0 +1,5 @@
+Metric	Value
+Read_Count	0
+Average_Read_Length(bp)	0.00 bp
+GC_Content(%)	0.00%
+Reads_with_Ns	0

@@ -1,0 +1,4 @@
+Read Count: 0
+Average Read Length: 0.00 bp
+GC Content: 0.00%
+Reads Containing Ns: 0 (0.00%)

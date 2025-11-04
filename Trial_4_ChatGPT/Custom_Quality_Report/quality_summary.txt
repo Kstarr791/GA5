@@ -1,0 +1,4 @@
+FASTQ Quality Assessment Report
+Generated: Mon Nov  3 11:58:49 PM EST 2025
+==========================================
+
